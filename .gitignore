@@ -26,9 +26,6 @@ ENV/
 *.xls
 data/temp_*
 
-# Streamlit
-.streamlit/
-
 # OS
 .DS_Store
 Thumbs.db
