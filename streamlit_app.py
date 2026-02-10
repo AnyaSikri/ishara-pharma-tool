@@ -1509,20 +1509,6 @@ with tab1:
                         fig_zscore.update_layout(height=300, margin=dict(l=20, r=20, t=20, b=20))
                         st.plotly_chart(fig_zscore, use_container_width=True)
                     
-                    # Display data tables
-                    st.header("Detailed Results")
-                    
-                    if analysis_method in ["Both WoW & Z-Score", "WoW Method Only"]:
-                        with st.expander("WoW Results Table"):
-                            display_dataframe(df_wow)
-                    
-                    if analysis_method in ["Both WoW & Z-Score", "Z-Score Method Only"]:
-                        with st.expander("Z-Score Results Table"):
-                            display_dataframe(df_zscore)
-                    
-                    if analysis_method == "Both WoW & Z-Score" and len(differences) > 0:
-                        with st.expander(f"Disagreements ({len(differences)} weeks)"):
-                            display_dataframe(differences)
                     
                 except Exception as e:
                     st.error(f"Error running analysis: {str(e)}")
@@ -1793,16 +1779,6 @@ with tab2:
                                 else:
                                     st.warning("Use Z-Score classification method for lag analysis.")
                             
-                            # Data tables in expanders
-                            st.divider()
-                            df_results = pd.DataFrame(analysis_results)
-                            df_selected = df_results[df_results['drug'].isin(selected_drugs)]
-                            
-                            with st.expander("Full Results Table"):
-                                df_display = df_selected[['drug', 'ticker', 'trx_date', 'category', 'scripts', 'stock_return']].copy()
-                                df_display['trx_date'] = df_display['trx_date'].dt.strftime('%Y-%m-%d')
-                                df_display['stock_return'] = df_display['stock_return'].round(2)
-                                display_dataframe(df_display)
                         else:
                             st.info("Select at least one drug to display the chart")
                     
