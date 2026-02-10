@@ -53,7 +53,7 @@ def classify_drug_maturity(df):
     total_weeks = len(df)
     
     print("\n" + "="*80)
-    print("🔍 DEBUG: DRUG MATURITY CLASSIFICATION")
+    print("DEBUG: DRUG MATURITY CLASSIFICATION")
     print("="*80)
     print(f"Total weeks in dataset: {total_weeks}")
     
@@ -173,7 +173,7 @@ def classify_wow_method(df, current_week_scripts, week_number, thresholds):
     """
     # Debug output for first few weeks
     if week_number <= 5:
-        print(f"\n🔍 DEBUG WoW - Week {week_number}:")
+        print(f"\nDEBUG WoW - Week {week_number}:")
         print(f"   Current scripts: {current_week_scripts}")
         print(f"   Thresholds being used: inline=±{thresholds['inline']}%, slight=±{thresholds['slight']}%, meaningful=±{thresholds['meaningful']}%")
     
@@ -269,7 +269,7 @@ def classify_zscore_method(df, current_week_scripts, week_number, baseline_windo
     """
     # Debug output for first few weeks
     if week_number <= 5:
-        print(f"\n🔍 DEBUG Z-Score - Week {week_number}:")
+        print(f"\nDEBUG Z-Score - Week {week_number}:")
         print(f"   Current scripts: {current_week_scripts}")
         print(f"   Baseline window: {baseline_window} weeks")
     
@@ -379,7 +379,7 @@ def run_dual_analysis(df_with_holidays, custom_zscore_slight=None, custom_zscore
     maturity = classify_drug_maturity(df_with_holidays)
     
     print("\n" + "="*80)
-    print("🔍 DEBUG: STARTING DUAL ANALYSIS")
+    print("DEBUG: STARTING DUAL ANALYSIS")
     print("="*80)
     print(f"Using WoW thresholds: {maturity['wow_thresholds']}")
     print(f"Using Z-Score baseline window: {maturity['baseline_window']} weeks")
@@ -440,7 +440,7 @@ def run_dual_analysis(df_with_holidays, custom_zscore_slight=None, custom_zscore
     df_zscore = pd.DataFrame(zscore_results)
     
     print("\n" + "="*80)
-    print("🔍 DEBUG: CLASSIFICATION SUMMARY")
+    print("DEBUG: CLASSIFICATION SUMMARY")
     print("="*80)
     print("\nWoW Method Classifications:")
     print(df_wow['classification'].value_counts().to_string())

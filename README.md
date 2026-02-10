@@ -4,29 +4,29 @@ A comprehensive Python tool for analyzing prescription data using two different 
 - **WoW Method** (Week-over-Week Percentage Change)
 - **Z-Score Method** (Statistical Analysis with rolling baseline)
 
-## 🚀 Deployment Options
+## Deployment Options
 
-- **📊 Web App**: [Deploy with Streamlit](#web-application)
-- **💻 Command Line**: [Run locally](#quick-start)
-- **📓 Jupyter Notebook**: [Use in Colab or locally](#jupyter-notebook)
+- **Web App**: [Deploy with Streamlit](#web-application)
+- **Command Line**: [Run locally](#quick-start)
+- **Jupyter Notebook**: [Use in Colab or locally](#jupyter-notebook)
 
 ## Features
 
-✨ **Dual Analysis Methods**
+**Dual Analysis Methods**
 - Week-over-Week percentage change classification
 - Z-Score statistical analysis with holiday-aware baseline
 
-📊 **Interactive Visualization**
+**Interactive Visualization**
 - 4-panel Plotly comparison chart
 - Script trend analysis with color-coded classifications
 - Timeline view of classification changes
 - Holiday markers and indicators
 
-🎯 **Smart Drug Maturity Classification**
+**Smart Drug Maturity Classification**
 - Automatically adjusts thresholds based on drug lifecycle stage
 - Brand New Release, Emerging/Expanding, or Fully Mature
 
-🎄 **Holiday Detection**
+**Holiday Detection**
 - Flags major US holidays automatically
 - Z-Score method excludes holidays from baseline calculations
 
@@ -51,7 +51,7 @@ Opens at `http://localhost:8501`
 - Interactive visualizations
 - Easy to share and deploy
 
-📖 See `docs/DEPLOYMENT_GUIDE.md` for deployment to Streamlit Cloud
+See `docs/DEPLOYMENT_GUIDE.md` for deployment to Streamlit Cloud
 
 #### Command Line 💻
 
@@ -240,12 +240,12 @@ print(f"Baseline window: {maturity['baseline_window']} weeks")
 
 ## Color Coding
 
-- 🔴 **Meaningfully Below:** #FF4444 (red)
-- 🟠 **Slightly Below:** #F18F01 (orange)
-- 🔵 **In-Line:** #2E86AB (blue)
-- 🟣 **Slightly Above:** #A23B72 (purple)
-- 🟢 **Meaningfully Above:** #06FFA5 (green)
-- ⚪ **Baseline Building:** #CCCCCC (gray)
+- **Meaningfully Below:** #FF4444 (red)
+- **Slightly Below:** #F18F01 (orange)
+- **In-Line:** #2E86AB (blue)
+- **Slightly Above:** #A23B72 (purple)
+- **Meaningfully Above:** #06FFA5 (green)
+- **Baseline Building:** #CCCCCC (gray)
 
 ## Requirements
 
@@ -257,17 +257,17 @@ numpy
 
 ## Testing Checklist
 
-- ✅ Loads CSV correctly with proper column names
-- ✅ Detects 4 holiday weeks in neffy data
-- ✅ Classifies neffy as "Emerging/Expanding" (50 weeks)
-- ✅ WoW uses ±10%/±25% thresholds for neffy
-- ✅ Z-Score excludes holidays from baseline
-- ✅ Both methods run without errors
-- ✅ Visualization renders with 4 panels
-- ✅ Holiday markers appear as red diamonds
-- ✅ Difference report shows specific disagreements (37 weeks)
-- ✅ Summary statistics print correctly
-- ✅ Agreement rate: 26% (13/50 weeks)
+- Loads CSV correctly with proper column names
+- Detects 4 holiday weeks in neffy data
+- Classifies neffy as "Emerging/Expanding" (50 weeks)
+- WoW uses ±10%/±25% thresholds for neffy
+- Z-Score excludes holidays from baseline
+- Both methods run without errors
+- Visualization renders with 4 panels
+- Holiday markers appear as red diamonds
+- Difference report shows specific disagreements (37 weeks)
+- Summary statistics print correctly
+- Agreement rate: 26% (13/50 weeks)
 
 ## Key Findings
 
@@ -276,7 +276,7 @@ numpy
 3. **Most common pattern:** WoW says stable ("In-Line") while Z-Score detects growth ("Slightly Above")
 4. **Holiday handling matters:** Week 13 (Thanksgiving) shows dramatic difference due to Z-Score's holiday exclusion
 
-## 📚 Additional Documentation
+## Additional Documentation
 
 - **`docs/DEPLOYMENT_GUIDE.md`** - How to deploy the web app
 - **`docs/CUSTOMIZATION_GUIDE.md`** - How to customize the Streamlit app
@@ -284,7 +284,7 @@ numpy
 - **`docs/VERIFICATION_CHECKLIST.md`** - Testing checklist
 - **`CLEANUP_SUMMARY.md`** - Folder organization details
 
-## 🎨 Customization
+## Customization
 
 Want to customize the app? See `docs/CUSTOMIZATION_GUIDE.md` for:
 - Visual customization (colors, themes, logos)
@@ -292,7 +292,7 @@ Want to customize the app? See `docs/CUSTOMIZATION_GUIDE.md` for:
 - Changing layout and components
 - Integrating with databases
 
-## 🚀 Deploy to Production
+## Deploy to Production
 
 See `docs/DEPLOYMENT_GUIDE.md` for:
 - Streamlit Cloud deployment (free, 5 min setup)
